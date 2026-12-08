@@ -1,0 +1,140 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    min-height: 100vh;
+}
+
+.container {
+    width: 45%;
+    background-color: white;
+    padding: 50px;
+}
+
+.container h2 {
+    color: #4149ed;
+    margin-bottom: 80px;
+}
+
+h1 {
+    color: #4149ed;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 1px solid #4149ed;
+}
+
+.remember {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remember label {
+    display: flex;
+    align-items: center;
+}
+
+.remember input {
+    width: auto;
+    margin-right: 8px;
+}
+
+a {
+    color: #4149ed;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.buttons {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+button {
+    background-color: #4149ed;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #283593;
+}
+
+.buttons a {
+    border: 1px solid #4149ed;
+    padding: 14px 30px;
+}
+
+.social {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.social a {
+    font-weight: bold;
+}
+
+.right {
+    width: 55%;
+    background-color: #f3f3f3;
+    padding: 40px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #555;
+    font-size: 18px;
+}
+
+.right img {
+    width: 80%;
+    margin-top: 100px;
+}
